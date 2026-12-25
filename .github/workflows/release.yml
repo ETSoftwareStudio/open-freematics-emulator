@@ -35,7 +35,7 @@ jobs:
       version: ${{ steps.release.outputs.version }}
     steps:
       - id: release
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
       # The release PR gets no pull_request runs (GITHUB_TOKEN), so start CI on it.
       - name: Run CI on the release PR
         if: steps.release.outputs.prs_created == 'true'
